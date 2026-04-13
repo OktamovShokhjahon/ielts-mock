@@ -1,0 +1,169 @@
+TECHNICAL MISSION
+IELTS Mock Test Web Platform
+
+1. Project Overview
+The goal of this project is to develop a web-based IELTS Mock Test platform for an educational center. The system allows administrators to create and manage mock exams, and users (students) to take full IELTS-style tests online.
+
+The platform must simulate a real IELTS exam environment including:
+- Reading
+- Listening
+- Writing
+
+2. Technology Stack
+
+Frontend:
+- Next.js
+- TailwindCSS
+
+Backend:
+- Node.js
+- Express.js
+- MongoDB
+
+Architecture:
+- /frontend (Next.js)
+- /backend (Express API)
+
+3. Authentication (Admin Panel)
+
+Route:
+- /admin
+
+Credentials:
+- Username: admin
+- Password: a@a@admina@a@
+
+Requirements:
+- Login form with validation
+- Protected routes
+
+4. Admin Panel
+
+Layout:
+- Sidebar navigation
+- Main content area
+
+4.1 Dashboard Section
+- Total mock tests created
+- Total attempts
+- Total participants
+- Average scores (optional)
+
+4.2 Mock Tests Management
+
+Features:
+- Display all mock tests as cards
+- Each includes:
+  - Name
+  - Creation date
+  - Status
+
+On Click (Modal):
+- Number of attempts
+- Total participants
+- Average score
+
+Create New Mock:
+- Button: "Create New"
+
+Mock Structure:
+
+Reading:
+- Passages
+- Question types:
+  - Multiple choice
+  - True/False/Not Given
+  - Fill in the blanks
+
+Listening:
+- Audio upload (MP3)
+- Questions linked to audio
+
+Writing:
+- Task 1 and Task 2
+- Text answer submission
+
+Settings:
+- Time limits
+- PIN code (auto-generated)
+
+Activate Mock:
+- "Start Mock" button
+- Makes mock available to users
+
+5. User Flow
+
+Homepage:
+- List of available mocks
+- Name + creation date
+
+Mock Page:
+- Start button
+
+Access Flow:
+1. Enter PIN
+2. Enter Name & Surname
+3. Start test
+
+6. Test Logic
+
+Sections:
+- Listening
+- Reading
+- Writing
+
+Rules:
+- Each section has timer
+- Auto move when time ends
+- Manual next allowed
+- No going back
+
+7. Completion
+
+Message:
+"Congratulations! You have successfully completed the mock test."
+
+8. Results (Admin)
+
+- Select mock
+- View participants list
+
+Participant Details:
+- Reading score
+- Listening score
+- Writing text
+- IELTS Band Score (0–9)
+
+Writing:
+- Checked manually by admin
+
+9. Database Structure
+
+MockTests:
+- title
+- createdAt
+- sections
+- timeLimits
+- pinCode
+- isActive
+
+Attempts:
+- mockId
+- user info
+- answers
+- scores
+- writingText
+- createdAt
+
+10. Additional Features
+
+- Timer persistence
+- Anti-cheating measures
+- Responsive design
+- Audio player
+
+11. Final Notes
+
+- Must simulate real IELTS exam
+- Clean UI/UX
+- Scalable and performant
